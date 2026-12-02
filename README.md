@@ -28,9 +28,13 @@ mros-zをZephyr上で動かし、ROS 2 Jazzy側と通信することを目指す
   - [Zephyr: Nucleo H753ZI](https://docs.zephyrproject.org/latest/boards/st/nucleo_h753zi/doc/index.html)
   - [Zephyr: ESP32-S3-DevKitC](https://docs.zephyrproject.org/latest/boards/espressif/esp32s3_devkitc/doc/index.html)
 - Software
+  - [mROS-base / mros-z](https://github.com/mROS-base/mros-z)
+  - [zephyrproject-rtos / zephyr](https://github.com/zephyrproject-rtos/zephyr) 
   - mROS 2: TBD
+  - [mros2-mbed](https://github.com/mROS-base/mros2-mbed)
+  - [mros2-esp32](https://github.com/mROS-base/mros2-esp32)
   - Zenoh: TBD
-  - mros-z: TBD
+
 
 ## 6. License
 Apache-2.0
