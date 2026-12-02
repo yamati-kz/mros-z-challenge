@@ -33,7 +33,8 @@ mros-zをZephyr上で動かし、ROS 2 Jazzy側と通信することを目指す
   - mROS 2: TBD
   - [mros2-mbed](https://github.com/mROS-base/mros2-mbed)
   - [mros2-esp32](https://github.com/mROS-base/mros2-esp32)
-  - Zenoh: TBD
+  - Zenoh: https://zenoh.io
+  - zenoh-pico: https://github.com/eclipse-zenoh/zenoh-pico
 
 
 ## 6. License
